@@ -15,6 +15,7 @@
 
 I build **AI-powered products and end-to-end applications**.
 
+▸**Open Source Contributor** · GSoC 2027 ·OWASP · Sugar Labs<br>
 ▸ **Creator and Maintainer** · [Skill Audit](https://github.com/DebugDyanmo/skill-audit) · npm audit for AI agent skills: detects prompt injection and data exfiltration\<br>
 ▸ **Building** · [Opportunity-OS](https://github.com/DebugDyanmo/Opportunity-OS) · every scholarship, job, and internship you are eligible for, matched, planned, and tracked in one place\<br>
 ▸ \<img src="skyline.svg" align="right" width="245" alt="pixel night skyline">**Open Source Contributor** · GSoC 2027 · [OWASP](https://github.com/OWASP) · [Sugar Labs](https://github.com/sugarlabs)\<br>
