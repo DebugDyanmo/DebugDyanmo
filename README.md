@@ -13,5 +13,3 @@ I build **AI-powered products and end-to-end applications**.
 ▸ **Runner-up** · Nagent AI Hackathon  
 ▸ **Top 1,500** · The Big Code 2026 (Google India)  
 ▸ **Top 200 Scholar** · Flipkart GWC 7.0  
-
-[Pixel Night Skyline](https://github.com/DebugDyanmo/DebugDyanmo/blob/main/skyline.svg) ([image](https://github.com/DebugDyanmo/DebugDyanmo/raw/main/skyline.svg))
