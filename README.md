@@ -1,4 +1,3 @@
-[DebugDyanmo](https://github.com/DebugDyanmo/DebugDyanmo)/README.md
 
 | **CS Student / Builder.** Learning, building, and shipping. | [LinkedIn](https://www.linkedin.com/in/mannatthukral/) · [Email](mailto:thukralmannat18@gmail.com) |
 | ----------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
